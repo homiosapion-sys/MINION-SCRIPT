@@ -1,5 +1,5 @@
 
-local WindUI = 
+local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/homiosapion-sys/MINION-SCRIPT/refs/heads/main/Minionscript.lua"))()
 
 local RunService = game:GetService("RunService")
 local Players = game:GetService("Players")
